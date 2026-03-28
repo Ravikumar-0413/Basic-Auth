@@ -1,0 +1,105 @@
+/* Page background */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #000000, #330000);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.loginbutton {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+    border: 1px solid #00eaff;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #00eaff;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.loginbutton:hover {
+    background: #00eaff;
+    color: black;
+    box-shadow: 0 0 12px #00eaff;
+    transform: scale(1.05);
+}
+
+.loginbutton:active {
+    transform: scale(0.97);
+}
+.register-heading{
+    text-align: center;
+    color: gold ;
+    margin-bottom: 20px;  
+}
+/* Main Card */
+.register-container {
+    background: #111111;
+    padding: 35px;
+    width: 360px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(255, 0, 0, 0.4);
+    border: 2px solid gold;
+}
+
+/* Title */
+.register-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: gold;
+    letter-spacing: 1px;
+}
+
+/* Labels */
+.register-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #ff4d4d;
+    font-weight: bold;
+}
+
+/* Inputs */
+.register-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    border: 1px solid gold;
+    background-color: #000000;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Input Focus */
+.register-form input:focus {
+    outline: none;
+    border-color: #ff0000;
+    box-shadow: 0 0 8px gold;
+}
+
+/* Button */
+.register-form button {
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(90deg, red, gold);
+    border: none;
+    border-radius: 6px;
+    color: black;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.register-form button:hover {
+    background: linear-gradient(90deg, gold, red);
+    transform: scale(1.03);
+}

@@ -1,0 +1,116 @@
+ .auth-wrapper {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #000000, #2b0000);
+    font-family: Arial, sans-serif;
+}
+.login-heading{
+    text-align: center;
+    color: gold 
+    ;
+    margin-bottom: 20px; 
+}
+.auth-card {
+    background: #111;
+    padding: 40px;
+    width: 360px;
+    border-radius: 15px;
+    border: 2px solid gold;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.4);
+}
+
+.auth-card h2 {
+    text-align: center;
+    color: gold;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    color: #ff4d4d;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid gold;
+    background: #000;
+    color: white;
+}
+
+input:focus {
+    outline: none;
+    border-color: red;
+    box-shadow: 0 0 8px gold;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(90deg, red, gold);
+    border: none;
+    border-radius: 6px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, gold, red);
+}
+
+.error-text {
+    background: #330000;
+    color: red;
+    padding: 8px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.nav-text {
+    text-align: center;
+    margin-top: 15px;
+    color: gold;
+}
+
+.nav-text a {
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-text a:hover {
+    text-decoration: underline;
+}
+.registerbutton {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+    border: 1px solid #00eaff;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #00eaff;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.registerbutton:hover {
+    background: #00eaff;
+    color: black;
+    box-shadow: 0 0 12px #00eaff;
+    transform: scale(1.05);
+}
+
+.registerbutton:active {
+    transform: scale(0.97);
+}
